@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | TikTok Uploader</title>
+    <style>
+      :root {
+        --bg: #f3f7ff;
+        --card: #ffffff;
+        --text: #13233f;
+        --muted: #53627a;
+        --line: #d8e3f5;
+        --accent: #0e67f4;
+        --accent-2: #00a09a;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        color: var(--text);
+        font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+        background:
+          radial-gradient(circle at 82% 20%, rgba(0, 160, 154, 0.16), transparent 26%),
+          var(--bg);
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 24px 18px 48px;
+      }
+
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: var(--card);
+        padding: 24px;
+        box-shadow: 0 10px 24px rgba(19, 35, 63, 0.06);
+      }
+
+      h1 {
+        margin: 0 0 6px;
+        font-size: clamp(1.7rem, 4vw, 2.2rem);
+      }
+
+      h2 {
+        margin: 24px 0 8px;
+        font-size: 1.05rem;
+      }
+
+      p,
+      li {
+        color: var(--muted);
+        line-height: 1.75;
+      }
+
+      ul {
+        margin: 8px 0 0;
+        padding-left: 1.2rem;
+      }
+
+      nav {
+        margin: 14px 0 18px;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: var(--text);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 7px 12px;
+        font-weight: 600;
+        background: #fff;
+      }
+
+      nav a:hover {
+        color: var(--accent);
+        border-color: var(--accent);
+      }
+
+      .mail {
+        display: inline-block;
+        margin-top: 2px;
+        color: var(--accent);
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .mail:hover {
+        text-decoration: underline;
+      }
+
+      .meta {
+        margin: 0 0 16px;
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+
+      .contact-box {
+        border: 1px dashed var(--line);
+        border-radius: 12px;
+        padding: 14px;
+        background: linear-gradient(135deg, #fafdff 0%, #eef8f7 100%);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <nav aria-label="Legal navigation">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+
+      <article class="card">
+        <h1>Contact</h1>
+        <p class="meta">Last updated: 2026-03-10</p>
+        <p>
+          TikTok Uploader に関するお問い合わせは、以下の窓口から受け付けています。機能不具合、プライバシー関連、規約に関する質問などをお送りください。
+        </p>
+
+        <h2>お問い合わせ窓口</h2>
+        <div class="contact-box">
+          <p>メールアドレス</p>
+          <a class="mail" href="mailto:support@example.com">support@example.com</a>
+          <p>通常 3 営業日以内を目安に返信します。</p>
+        </div>
+
+        <h2>送信時のお願い</h2>
+        <ul>
+          <li>件名に「TikTok Uploader 問い合わせ」を含めてください。</li>
+          <li>不具合報告の場合は、発生日時・再現手順・画面情報を記載してください。</li>
+          <li>個人情報や認証トークン等の機微情報は本文に記載しないでください。</li>
+        </ul>
+      </article>
+    </main>
+  </body>
+</html>
